@@ -1,0 +1,6 @@
+学生进入03_学生代码/code；教师预跑进入01_教师PPT/教师参考代码。所有终端保持同一目录、同一Python。若命令为python3，全程一致替换。
+python preflight.py
+python -m unittest -v test_public
+补完policy.py后：
+python observe_reproduction.py
+初始骨架NotImplementedError为预期未完成。教学锁与候选夹具为本地合成数据，不是真实模型，也不安装、不启动 Docker。本课无需第二个终端，也不要求编写 Dockerfile。

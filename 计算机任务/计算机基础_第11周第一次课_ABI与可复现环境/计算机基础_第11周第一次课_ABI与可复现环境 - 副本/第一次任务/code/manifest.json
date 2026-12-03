@@ -1,0 +1,14 @@
+{
+  "kind": "synthetic teaching catalog, not a real model or container image",
+  "catalog": "catalog.json",
+  "host": "workshop-linux",
+  "cases": [
+    "compatible",
+    "abi_os",
+    "abi_python",
+    "abi_tag_only",
+    "missing_lib",
+    "env_missing",
+    "env_empty_via_host"
+  ]
+}

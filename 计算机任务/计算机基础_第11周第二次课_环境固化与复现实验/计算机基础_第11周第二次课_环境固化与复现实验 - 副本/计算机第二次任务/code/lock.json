@@ -1,0 +1,14 @@
+{
+  "os_arch": "linux_x86_64",
+  "python_tag": "cp39",
+  "abi_tag": "cp39",
+  "libs": {
+    "libc.so.6": "2.31",
+    "libm.so.6": "2.31",
+    "libvision.so.1": "1.4.0"
+  },
+  "env": {
+    "MODEL_HOME": "/opt/models",
+    "LD_LIBRARY_PATH": "/opt/workshop/lib"
+  }
+}

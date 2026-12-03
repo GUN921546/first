@@ -1,0 +1,211 @@
+{
+  "kind": "synthetic teaching catalog, not a real model or container image",
+  "lock": {
+    "os_arch": "linux_x86_64",
+    "python_tag": "cp39",
+    "abi_tag": "cp39",
+    "libs": {
+      "libc.so.6": "2.31",
+      "libm.so.6": "2.31",
+      "libvision.so.1": "1.4.0"
+    },
+    "env": {
+      "MODEL_HOME": "/opt/models",
+      "LD_LIBRARY_PATH": "/opt/workshop/lib"
+    }
+  },
+  "lock_spec": "linux_x86_64|cp39|cp39;libc.so.6=2.31,libm.so.6=2.31,libvision.so.1=1.4.0;MODEL_HOME=/opt/models,LD_LIBRARY_PATH=/opt/workshop/lib",
+  "candidates": {
+    "reproduced": {
+      "name": "image-vision-locked",
+      "os_arch": "linux_x86_64",
+      "python_tag": "cp39",
+      "abi_tag": "cp39",
+      "libs": {
+        "libc.so.6": "2.31",
+        "libm.so.6": "2.31",
+        "libvision.so.1": "1.4.0"
+      },
+      "env": {
+        "MODEL_HOME": "/opt/models",
+        "LD_LIBRARY_PATH": "/opt/workshop/lib"
+      },
+      "isolation": "isolated",
+      "leaked_host_paths": []
+    },
+    "lock_os": {
+      "name": "image-vision-macos",
+      "os_arch": "macosx_arm64",
+      "python_tag": "cp39",
+      "abi_tag": "cp39",
+      "libs": {
+        "libc.so.6": "2.31",
+        "libm.so.6": "2.31",
+        "libvision.so.1": "1.4.0"
+      },
+      "env": {
+        "MODEL_HOME": "/opt/models",
+        "LD_LIBRARY_PATH": "/opt/workshop/lib"
+      },
+      "isolation": "isolated",
+      "leaked_host_paths": []
+    },
+    "lock_python": {
+      "name": "image-vision-cp311",
+      "os_arch": "linux_x86_64",
+      "python_tag": "cp311",
+      "abi_tag": "cp311",
+      "libs": {
+        "libc.so.6": "2.31",
+        "libm.so.6": "2.31",
+        "libvision.so.1": "1.4.0"
+      },
+      "env": {
+        "MODEL_HOME": "/opt/models",
+        "LD_LIBRARY_PATH": "/opt/workshop/lib"
+      },
+      "isolation": "isolated",
+      "leaked_host_paths": []
+    },
+    "lock_abi": {
+      "name": "image-vision-abi3",
+      "os_arch": "linux_x86_64",
+      "python_tag": "cp39",
+      "abi_tag": "abi3",
+      "libs": {
+        "libc.so.6": "2.31",
+        "libm.so.6": "2.31",
+        "libvision.so.1": "1.4.0"
+      },
+      "env": {
+        "MODEL_HOME": "/opt/models",
+        "LD_LIBRARY_PATH": "/opt/workshop/lib"
+      },
+      "isolation": "isolated",
+      "leaked_host_paths": []
+    },
+    "lock_lib_set": {
+      "name": "image-vision-extra-lib",
+      "os_arch": "linux_x86_64",
+      "python_tag": "cp39",
+      "abi_tag": "cp39",
+      "libs": {
+        "libc.so.6": "2.31",
+        "libm.so.6": "2.31",
+        "libvision.so.1": "1.4.0",
+        "libfoo.so.1": "1.0.0"
+      },
+      "env": {
+        "MODEL_HOME": "/opt/models",
+        "LD_LIBRARY_PATH": "/opt/workshop/lib"
+      },
+      "isolation": "isolated",
+      "leaked_host_paths": []
+    },
+    "lock_env_set": {
+      "name": "image-vision-extra-env",
+      "os_arch": "linux_x86_64",
+      "python_tag": "cp39",
+      "abi_tag": "cp39",
+      "libs": {
+        "libc.so.6": "2.31",
+        "libm.so.6": "2.31",
+        "libvision.so.1": "1.4.0"
+      },
+      "env": {
+        "MODEL_HOME": "/opt/models",
+        "LD_LIBRARY_PATH": "/opt/workshop/lib",
+        "WORKSHOP_TOKEN": "required"
+      },
+      "isolation": "isolated",
+      "leaked_host_paths": []
+    },
+    "drift_lib_version": {
+      "name": "image-vision-lib-upgrade",
+      "os_arch": "linux_x86_64",
+      "python_tag": "cp39",
+      "abi_tag": "cp39",
+      "libs": {
+        "libc.so.6": "2.31",
+        "libm.so.6": "2.31",
+        "libvision.so.1": "1.5.0"
+      },
+      "env": {
+        "MODEL_HOME": "/opt/models",
+        "LD_LIBRARY_PATH": "/opt/workshop/lib"
+      },
+      "isolation": "isolated",
+      "leaked_host_paths": []
+    },
+    "drift_env_value": {
+      "name": "image-vision-env-moved",
+      "os_arch": "linux_x86_64",
+      "python_tag": "cp39",
+      "abi_tag": "cp39",
+      "libs": {
+        "libc.so.6": "2.31",
+        "libm.so.6": "2.31",
+        "libvision.so.1": "1.4.0"
+      },
+      "env": {
+        "MODEL_HOME": "/tmp/models",
+        "LD_LIBRARY_PATH": "/opt/workshop/lib"
+      },
+      "isolation": "isolated",
+      "leaked_host_paths": []
+    },
+    "drift_env_empty": {
+      "name": "image-vision-env-empty",
+      "os_arch": "linux_x86_64",
+      "python_tag": "cp39",
+      "abi_tag": "cp39",
+      "libs": {
+        "libc.so.6": "2.31",
+        "libm.so.6": "2.31",
+        "libvision.so.1": "1.4.0"
+      },
+      "env": {
+        "MODEL_HOME": "",
+        "LD_LIBRARY_PATH": "/opt/workshop/lib"
+      },
+      "isolation": "isolated",
+      "leaked_host_paths": []
+    },
+    "isolation_unpacked": {
+      "name": "host-unpacked-workshop",
+      "os_arch": "linux_x86_64",
+      "python_tag": "cp39",
+      "abi_tag": "cp39",
+      "libs": {
+        "libc.so.6": "2.31",
+        "libm.so.6": "2.31",
+        "libvision.so.1": "1.4.0"
+      },
+      "env": {
+        "MODEL_HOME": "/opt/models",
+        "LD_LIBRARY_PATH": "/opt/workshop/lib"
+      },
+      "isolation": "unpacked-host",
+      "leaked_host_paths": []
+    },
+    "isolation_leaked": {
+      "name": "image-vision-bind-leak",
+      "os_arch": "linux_x86_64",
+      "python_tag": "cp39",
+      "abi_tag": "cp39",
+      "libs": {
+        "libc.so.6": "2.31",
+        "libm.so.6": "2.31",
+        "libvision.so.1": "1.4.0"
+      },
+      "env": {
+        "MODEL_HOME": "/opt/models",
+        "LD_LIBRARY_PATH": "/opt/workshop/lib"
+      },
+      "isolation": "isolated",
+      "leaked_host_paths": [
+        "/usr/lib/host"
+      ]
+    }
+  }
+}

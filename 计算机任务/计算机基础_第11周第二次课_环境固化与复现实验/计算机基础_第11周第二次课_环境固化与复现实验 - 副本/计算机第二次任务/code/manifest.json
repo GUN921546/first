@@ -1,0 +1,18 @@
+{
+  "kind": "synthetic teaching catalog, not a real model or container image",
+  "catalog": "catalog.json",
+  "lock": "lock.json",
+  "cases": [
+    "reproduced",
+    "lock_os",
+    "lock_python",
+    "lock_abi",
+    "lock_lib_set",
+    "lock_env_set",
+    "drift_lib_version",
+    "drift_env_value",
+    "drift_env_empty",
+    "isolation_unpacked",
+    "isolation_leaked"
+  ]
+}
